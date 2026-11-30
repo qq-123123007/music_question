@@ -160,9 +160,9 @@ function renderTeachPage() {
         ["高音譜號", "低音譜號", "升號", "降號"],
         ["音符", "休止符", "附點音符"],
         ["拍號", "拍子分類"],
-        ["大調調號"],
         ["音名"],
-        ["首調唱名"]
+        ["首調唱名"],
+        ["大調調號"]
     ];
     const requestedPage = Number(location.hash.replace("#", ""));
     const pageIndex = Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= teachPages.length
