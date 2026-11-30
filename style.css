@@ -537,11 +537,11 @@ button.wrong {
 
 @media (hover: none) and (pointer: coarse) {
     .key-staff .clef-symbol {
-        transform: translateY(6px);
+        transform: translateY(2px);
     }
 
     .key-staff .accidental-sharp,
     .key-staff .accidental-flat {
-        transform: translateY(4px);
+        transform: translateY(1px);
     }
 }
