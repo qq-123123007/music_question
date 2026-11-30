@@ -494,3 +494,36 @@ button.wrong {
     font-size: 22px;
     fill: var(--accent);
 }
+
+@media (max-width: 640px) {
+    .quiz-container {
+        padding: 1.4rem 0.9rem 1.6rem;
+    }
+
+    .teach-symbol {
+        display: block;
+        line-height: 1;
+        margin-top: 0.85rem;
+        margin-bottom: 0.55rem;
+    }
+
+    .teach-list,
+    .teach-staff-row {
+        grid-template-columns: 1fr;
+    }
+
+    .teach-item-name,
+    .teach-item-note {
+        line-height: 1.45;
+        word-break: keep-all;
+    }
+
+    .key-staff .clef-symbol {
+        transform: translateY(6px);
+    }
+
+    .key-staff .accidental-sharp,
+    .key-staff .accidental-flat {
+        transform: translateY(4px);
+    }
+}
