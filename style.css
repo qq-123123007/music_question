@@ -74,6 +74,14 @@ body {
     background: #2b6cb0;
 }
 
+.app-version {
+    position: fixed;
+    left: 1rem;
+    bottom: 0.75rem;
+    color: #a0aec0;
+    font-size: 0.85rem;
+}
+
 .teach-body {
     align-items: flex-start;
     padding: 1.5rem 1rem;
