@@ -156,6 +156,23 @@ body {
     line-height: 1.65;
 }
 
+.teach-detail {
+    margin: 0 0 0.9rem;
+    color: #4a5568;
+    font-size: 0.92rem;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.teach-detail ul {
+    margin: 0.2rem 0 0;
+    padding-left: 1.2rem;
+}
+
+.teach-detail li + li {
+    margin-top: 0.35rem;
+}
+
 .teach-staff-row {
     display: grid;
     grid-template-columns: 1fr 1fr;

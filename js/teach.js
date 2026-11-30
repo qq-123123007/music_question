@@ -110,7 +110,14 @@ teachLessons.push(
     {
         title: "大調調號",
         accent: "#7c3aed",
-        text: "數升號或降號就能知道大調。升號順序是 F、C、G、D、A、E、B。降號順序是 B、E、A、D、G、C、F。低音譜號的數量一樣。",
+        text: "只要記住「升號看最後一個往上數半音，降號看倒數第二個」，就能找出大調。",
+        detail: `<ul>
+            <li>升號：最後一個升號再高半音。1 個升號是 F♯，再高半音是 G 大調。2 個升號最後是 C♯，再高半音是 D 大調。</li>
+            <li>降號：倒數第二個降號就是調名。2 個降號倒數第二是 B♭，所以是降 B 大調。3 個降號倒數第二是 E♭，所以是降 E 大調。</li>
+            <li>在首調唱名裡，降號調號的最後一個降號永遠是 Fa。例如降 B 大調最後一個降號是 E♭，E♭ 就是 Fa。</li>
+            <li>只有 1 個降號時沒有倒數第二個，要記住是 F 大調。沒有升降號是 C 大調。</li>
+            <li>升號順序 F、C、G、D、A、E、B。降號順序正好相反：B、E、A、D、G、C、F。低音譜號的數量一樣。</li>
+        </ul>`,
         staves: majorKeys.map(key => ({
             label: key.name,
             html: showMajorKey(key.name, "treble")
@@ -195,6 +202,7 @@ function renderTeachPage() {
             <h2>${lesson.title}</h2>
             ${symbol}
             ${lesson.text ? `<p>${lesson.text}</p>` : ""}
+            ${lesson.detail ? `<div class="teach-detail">${lesson.detail}</div>` : ""}
             ${staves}
             ${items}
         </section>`;
